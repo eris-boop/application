@@ -2,6 +2,22 @@
 
 Prototipe aplikasi mobile untuk mencatat aktivitas produktivitas, olahraga, dan nutrisi. Sumber aplikasi berada di direktori Expo.
 
+## Arsitektur
+
+Prototipe Expo mengelompokkan layar menurut aktivitas dan memakai komponen serta data contoh.
+
+```mermaid
+flowchart TD
+  U[User] --> E[Expo Router]
+  E --> P[Productivity screen]
+  E --> F[Fitness screen]
+  E --> N[Nutrition screen]
+  P --> C[UI components]
+  F --> C
+  N --> C
+  C --> M[Sample data]
+```
+
 ## Fitur dalam prototipe
 
 - Tampilan produktivitas dan kebiasaan
