@@ -1,10 +1,33 @@
-# application
-aplikasi produktif dan kesehatan sederhana
+# Productivity & Wellness App
 
-![S](https://github.com/eris-boop/application/blob/7ab6ba8defc0c83f3d407326bf75bcd4a39e73d6/WhatsApp%20Image%202025-07-07%20at%2021.54.13_3799a4e3.jpg)
+Prototipe aplikasi mobile untuk mencatat aktivitas produktivitas, olahraga, dan nutrisi. Sumber aplikasi berada di direktori Expo.
 
-![S](https://github.com/eris-boop/application/blob/a4e6386f84d1a4dd3f3104036d1c157caaf30c1b/sample%20application.1.1/WhatsApp%20Image%202025-07-07%20at%2021.54.14_6cd22748.jpg)
+## Fitur dalam prototipe
 
-![S](https://github.com/eris-boop/application/blob/8ace1e07195aee9cc62970ccdd96a7d4c9543a0a/WhatsApp%20Image%202025-07-07%20at%2021.54.14_6cd22748.jpg)
+- Tampilan produktivitas dan kebiasaan
+- Layar aktivitas kebugaran
+- Pencatatan nutrisi dengan data contoh
 
-![S](https://github.com/eris-boop/application/blob/c775c1106163825f52cc3a6769c1233b2e5be1e2/WhatsApp%20Image%202025-07-07%20at%2021.54.15_76f8afa9.jpg)
+## Menjalankan
+
+Masuk ke direktori aplikasi
+
+```sh
+cd "sample application.1.1/=1/APP"
+```
+
+Proyek menyediakan `bun.lock` serta skrip Rork untuk menjalankan lingkungan pengembangan. Dengan Bun dan akses ke layanan Rork yang diperlukan
+
+```sh
+bun install --frozen-lockfile
+bun run start
+```
+
+Skrip menggunakan identitas proyek Rork yang sudah dikonfigurasi. Pastikan akun Anda memiliki akses. Konfigurasi Expo dan dependensi terdapat di `package.json`.
+
+## Struktur
+
+- `Tabs/` berisi layar utama.
+- `components/` berisi komponen antarmuka.
+- `mocks/` berisi data contoh.
+- `assets/` berisi aset visual.
